@@ -12,9 +12,9 @@ Il y aura possiblité de rechercher des articles particuliers (via searchbar + r
 ## Liste des fonctionnalités par rôle
 
 | Rôle | Fonctionnalités|
-| -------- | --------   |
+| ---------- | --------   |
 | Invité     | voir articles       |
-| Utilisateur     | acheter, noter, commenter articles        |
-| Admin     | ajouter, supprimer, modifier articles       |
+| Utilisateur| acheter, noter, commenter articles        |
+| Admin      | ajouter, supprimer, modifier articles       |
 
 A noter qu'un rôle "supérieur" aura toutes les possibilités d'un rôle "inférieur" (Un admin pourra faire tout ce que peut faire un utilisateur et un invité)
