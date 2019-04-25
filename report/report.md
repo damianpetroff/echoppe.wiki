@@ -46,3 +46,6 @@ Un utilisateur d’un rôle “supérieur” a accès aux droits des rôles “i
 # Conclusion
 
 ## Bugs connus
+
+- Les commentaires et les ratings sont passés à la vue via un dictionnaire, mais ni les commentaires ni les ratings ne sont garantis être uniques (clé)
+- Quand on supprime un article déjà présent dans une commande, l’affichage des commandes concernées bug (problème de cascade?)
