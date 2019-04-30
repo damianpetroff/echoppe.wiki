@@ -22,6 +22,23 @@ Notre application est un monolithe.
 
 ![Schéma d'architecture](img/architecture_echoppe.png)
 
+- ArticleController gère tout ce qui est lié aux articles:
+    - servir la page listant les articles selon un critère de tri donné
+    - servir la page contenant les détails d'un article
+    - servir la page de recherche avancée
+    - servir la page et gérer les requêtes pour l'ajout et la modification d'articles
+    - gérer les requêtes pour la suppression d'articles
+    - servir la page listant les articles
+    - gérer les requêtes pour ajouter les commentaires et les notes pour un article donné
+    - servir la page résumant une commande passée ou un paiement
+    - gérer l'achat d'un article, en l'ajoutant dans la commande la plus récente, ou s'il n'y a pas de commande non-payée, on en crée une
+    - recherche d'articles
+
+- HomeController gère tout ce qui est lié aux utilisateurs:
+    - servir la page de profil pour un utilisateur connecté, contenant la liste des commandes passées
+    - gérer l'inscription d'un utilisateur
+
+
 # Fonctionnalités
 
 - Barre de recherche et recherche avancée
