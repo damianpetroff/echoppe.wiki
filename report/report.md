@@ -1,15 +1,17 @@
 ---
-documentclass: "report"
+documentclass: "article"
 papersize: "a4"
 title: "Rapport - échoppe - Projet JEE"
 institute: "Haute École Arc"
 author: "Sergiy Goloviatinski / Damian Petroff / Quentin Michel, inf3dlm-b"
-date: "Haute École Arc, le 25 avril 2019"
-geometry: margin=2cm
+date: "Haute École Arc, le 3 mai 2019"
+geometry: margin=2.5cm
 linestretch: 1.0
 output: pdf_document
 toc: toc
 ---
+
+\newpage
 
 # Introduction
 
@@ -132,6 +134,8 @@ Seul **l'administrateur** est autorisé à effectuer ces 3 actions, ce sont des 
 Nous avons fait des tests unitaires pour tous les "Repository" et le Controller "ArticleController" bien que celui-ci ne se trouve pas dans le projet (disponible dans un dossier à côté) car pour qu'il fonctionne, il ne fallait pas "seeder" la base de donnée. A l'intérieur de "ArticleControllerTest", nous testons les cas simples et avons rencontré un problème lorsqu'il a fallu tester un accès avec un "role". On pense qu'il manquait une dépendance ou une brique dans Spring-security ou autres.
 
 Mais dans l'ensemble, nous avons testé un maximum de choses malgré le peu de temps et de connaissances (peu vu en cours) envers les tests.
+
+\newpage
 
 # Conclusion
 
